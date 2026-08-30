@@ -1,0 +1,26 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Secrets / local env ----
+.env
+*.key
+
+# ---- Generated data (rebuilt by data/generate_demo_data.py) ----
+data/*.duckdb
+
+# ---- Generated artifacts (rebuilt by the make_*.py scripts) ----
+Narrate.pptx
+architecture.png
+~$*.pptx
+*.tmp
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

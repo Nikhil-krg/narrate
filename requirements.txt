@@ -1,0 +1,8 @@
+duckdb>=1.1
+pandas>=2.2
+numpy>=2.1
+scikit-learn>=1.5
+streamlit>=1.39     # optional - only needed for the web demo
+plotly>=5.20        # optional - richer charts in the web demo
+google-genai>=1.0   # optional - AI narration via Google Gemini (default provider)
+openai>=1.50        # optional - AI narration via OpenAI (alternative provider)
